@@ -1,4 +1,9 @@
-**AI & ML (4th Semester)** — Mechanical & Smart Manufacturing Engineering (MSME), **VSSUT Burla**.
+# AI & ML — Winter Shutdown Shift
 
-- **Name:** Shreeya Routray
-- **Registration No.:** `2502190005`
+4th Sem MSME warm-up repo · **VSSUT Burla**  
+**Name:** Shreeya Routray (`2502190005`)
+
+## Progress
+- [x] **Job 00:** Base Camp — GitHub profile & repo setup
+- [x] **Job 01:** Image Classifier — Trained Pen/Coin/Eraser model on Teachable Machine
+- [ ] **Job 02 – 10:** Upcoming
