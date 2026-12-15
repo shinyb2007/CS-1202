@@ -6,4 +6,5 @@
 ## Progress
 - [x] **Job 00:** Base Camp — GitHub profile & repo setup
 - [x] **Job 01:** Image Classifier — Trained Pen/Coin/Eraser model on Teachable Machine
-- [ ] **Job 02 – 10:** Upcoming
+- [x] **Job 02:** Robot Path Planning — Compared Dijkstra vs A* search in PythonRobotics
+- [ ] 
