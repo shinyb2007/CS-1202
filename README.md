@@ -8,4 +8,6 @@
 - [x] **Job 01:** Image Classifier — Trained Pen/Coin/Eraser model on Teachable Machine
 - [x] **Job 02:** Robot Path Planning — Compared Dijkstra vs A* search in PythonRobotics
 - [x] **Job 03:** Textbook Search Algorithms — Compared BFS vs A* on the Romania map in aima-python
-- [ ] 
+- [x] **Job 04:** Neural Network Intro — Spiral dataset on TensorFlow Playground (Test loss 0.007 with 7 hidden neurons)
+- [x] **Job 05:** Regression & Data — Pumpkin prices lesson & quiz (100%) from ML-For-Beginners
+- [ ] **Job 06 – 10:** Upcoming
