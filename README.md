@@ -11,3 +11,6 @@
 - [x] **Job 04:** Neural Network Intro — Spiral dataset on TensorFlow Playground (Test loss 0.007 with 7 hidden neurons)
 - [x] **Job 05:** Regression & Data — Pumpkin prices lesson & quiz (100%) from ML-For-Beginners
 - [x] **Job 06:** How Neural Networks Learn — Forked micrograd and understood `.backward()` / backpropagation
+- [x] **Job 07:** End-to-End ML Workflow — Ran California housing data & histograms in Colab (handson-ml3)
+- [ ] **Job 08 – 10:** Upcoming
+
