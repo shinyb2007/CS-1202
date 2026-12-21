@@ -12,5 +12,5 @@
 - [x] **Job 05:** Regression & Data — Pumpkin prices lesson & quiz (100%) from ML-For-Beginners
 - [x] **Job 06:** How Neural Networks Learn — Forked micrograd and understood `.backward()` / backpropagation
 - [x] **Job 07:** End-to-End ML Workflow — Ran California housing data & histograms in Colab (handson-ml3)
-- [ ] **Job 08 – 10:** Upcoming
+- [x] **Job 08:** Quality Control with Vision — Explored anomalib (Apache-2.0) & MVTec AD workshop categories (`screw`, `metal nut`, `cable`)
 
