@@ -17,5 +17,6 @@
 - [x] **Job 10:** AI for Bharat and for everyone— Explored [IndicTrans2](https://github.com/AI4Bharat/IndicTrans2) by AI4Bharat and Followed [AI4Bharat](https://github.com/AI4Bharat) on GitHub
 ### Project idea: Power-cut-aware job planner
 At home in Dhenkanal, small fabrication workshops can lose time and material when power cuts hit during long jobs. AI could help by combining scheduled TPCODL feeder outage notices with a simple ML model (Logistic Regression / Random Forest) trained on past outage logs to estimate hourly cut risk, move longer jobs into safer hours, and show the day's plan in Odia using IndicTrans2.
+
 **Status:** Idea stage, no prototype yet.
 
